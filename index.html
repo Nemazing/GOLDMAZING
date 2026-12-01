@@ -1,0 +1,462 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GOLDMAZING</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">
+        <img src="assets/img/logo.svg" alt="Logo">
+
+        <div class="logo-text">
+          <span>GOLDMAZING</span>
+          <span>ONLINE</span>
+        </div>
+
+      </div>
+
+      <div class="header__online">
+        <svg class="header__online--icon" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g opacity=".75" fill="#fff">
+            <path d="M6.494 8a2.512 2.512 0 0 0 2.51-2.51 2.512 2.512 0 0 0-2.51-2.51 2.512 2.512 0 0 0-2.51 2.51A2.512 2.512 0 0 0 6.494 8Zm.94.627H5.553a3.769 3.769 0 0 0-3.764 3.765v.628h9.411v-.628a3.768 3.768 0 0 0-3.764-3.765Z"></path>
+            <path d="M10.951 7.403a3.558 3.558 0 0 0 .471-2.159c-.112-1.12-.737-2.109-1.759-2.786L8.97 3.504c.702.465 1.13 1.128 1.204 1.866A2.317 2.317 0 0 1 9.5 7.243l-.748.748 1.015.298c2.656.778 2.686 3.449 2.686 3.476h1.255c0-1.123-.6-3.316-2.758-4.362Z"></path>
+          </g>
+        </svg>
+        <p class="header__online_text">Игроков:</p>
+        <span class="header__online_count">ОБТ</span>
+      </div>
+
+    <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="mainNav">
+      <a href="#">Главная</a>
+      <a href="#">Форум</a>
+      <a href="#news">Новости</a>
+      <a href="#media">О проекте</a>
+
+      <a href="donate.html" class="nav-donate">Пополнить счёт</a>
+    </nav>
+
+    <div class="right-panel">
+      <div class="socials">
+        <a href="https://vk.ru/club243613082" target="_blank" aria-label="VK">
+          <i class="fa-brands fa-vk"></i>
+        </a>
+
+        <a href="https://t.me/GOLDMAZING" target="_blank" aria-label="Telegram">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+
+        <a href="https://discord.gg/wAczxzJzvF" target="_blank" aria-label="Discord">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+      </div>
+
+      <a href="donate.html" class="btn">Пополнить счёт</a>
+    </div>
+  </header>
+
+  <section class="hero">
+  <video class="hero-video" id="heroVideo" autoplay muted loop playsinline>
+    <source src="assets/video/0531.mp4" type="video/mp4">
+  </video>
+
+  <div class="content">
+    <h1>СОЗДАЙ СВОЮ ИСТОРИЮ В <span>GOLDMAZING</span></h1>
+    <p>Проект с открытым миром, который дарит вам незабываемые эмоции и полную свободу действий.</p>
+
+      <div class="actions">
+        <a href="https://dropmefiles.com/13pBe" target="_blank" rel="noopener" class="btn">
+          <i class="fa-solid fa-download"></i> Начать играть
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <h2>НОВОСТИ ПРОЕКТА</h2>
+    <div class="news-slider">
+      <div class="news-track">
+        <div class="news-card">
+          <div class="news-img-wrap">
+            <img src="assets/img/news/news1.png" alt="Новый автомобиль">
+          </div>
+          <div class="news-content">
+            <h3>Разработка проекта</h3>
+            <p>Мы продолжаем дорабатывать сервер, шлифуем ключевые игровые системы и готовим основу для стабильного старта.
+              Команда работает над визуальной частью, балансом и удобством первых часов игры, чтобы проект ощущался цельно
+              уже с первого захода также в игру добавлена новая машина!.</p>
+            <div class="news-footer">
+              <span class="news-date">20.11.2026</span>
+              <a href="https://t.me/GOLDMAZING" class="news-link">Подробнее <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <div class="news-img-wrap">
+            <img src="assets/img/news/news2.png" alt="Новая графика">
+          </div>
+          <div class="news-content">
+            <h3>Новая графика</h3>
+            <p>Обновляем визуальную подачу проекта: от материалов окружения до света, интерфейса и акцентных деталей.
+              Нам важно сохранить характер сервера и при этом сделать картинку современнее, чище и приятнее в каждой сцене.</p>
+            <div class="news-footer">
+              <span class="news-date">23.11.2026</span>
+              <a href="https://t.me/GOLDMAZING" class="news-link">Подробнее <span>→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="news-card">
+          <div class="news-img-wrap">
+            <img src="assets/img/news/news3.png" alt="Сезон I: Новогодний драйв">
+          </div>
+          <div class="news-content">
+            <h3>Сезон I: Новогодний драйв</h3>
+            <p>Первый сезон приносит тематические активности, награды и атмосферные события. Мы делаем упор на живой мир,
+              регулярные обновления и контент, который будет приятно открывать не только новичкам, но и тем, кто задержится
+              в проекте надолго.</p>
+            <div class="news-footer">
+              <span class="news-date">23.11.2026</span>
+              <a href="https://t.me/wisecrmp/8" class="news-link">Подробнее <span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="media-section" id="media">
+    <div class="media-info">
+      <h2>О ПРОЕКТЕ</h2>
+      <p>Ролевая игра, где ты сам решаешь, кем быть: одиночкой или лидером, героем или теневым боссом. Прокачивайся,
+        собирай команду и строй репутацию. Присоединяйся к проекту и создавай свою историю в мире GOLDMAZING.</p>
+    </div>
+
+    <div class="big-video-container">
+      <video id="loop-player" class="big-video" autoplay muted playsinline></video>
+      <div class="video-indicator">
+        <!-- ID должен быть строго таким -->
+        <span id="current-video-name">Привет</span>
+      </div>
+    </div>
+
+    <script>
+      const player = document.getElementById('loop-player');
+      const nameSpan = document.getElementById('current-video-name');
+
+      const playlist = [
+        { src: 'assets/video/samurai.mp4', name: 'Новый донатный пак: в нём есть новый скин «Samurai» с тремя стилями, новое авто, а также красивая и плавная анимация.' },
+        { src: 'assets/video/fluffy.mp4',  name: 'Новый донатный пак: в нём есть новый скин «Fluffy» с котом на плече, и тремя стилями скины новое авто, а также красивая и плавная анимация и эксклюзивный танец.' }
+      ];
+
+      let current = 0;
+
+      function playCurrent() {
+        player.src = playlist[current].src;
+        // ВОТ ЭТА СТРОКА МЕНЯЕТ НАДПИСЬ
+        nameSpan.textContent = playlist[current].name;
+        player.load();
+        player.play().catch(() => playNext());
+      }
+
+      function playNext() {
+        current = (current + 1) % playlist.length;
+        playCurrent();
+      }
+
+      player.addEventListener('ended', playNext);
+      player.addEventListener('error', playNext);
+
+      // Дополнительная страховка на случай, если браузер не сгенерирует 'ended'
+      player.addEventListener('timeupdate', () => {
+        if (player.duration > 0 && player.currentTime >= player.duration - 0.5) {
+          playNext();
+        }
+      });
+
+      playCurrent();
+    </script>
+  </section>
+
+  <footer class="majestic-footer" data-v-b6e8800a>
+    <div class="company" data-v-b6e8800a>
+      <div class="footer-logo">
+        <img src="assets/img/logo.svg" alt="GOLDMAZING">
+        <div class="logo-text">
+          <span>GOLDMAZING</span>
+          <span>ONLINE</span>
+        </div>
+      </div>
+    </div>
+
+    <nav data-v-b6e8800a>
+      <ul data-v-b6e8800a>
+        <li class="nav-block" data-v-b6e8800a>
+          <span class="title" data-v-b6e8800a>Игрокам</span>
+          <ul data-v-b6e8800a>
+            <li data-v-b6e8800a><a href="assets/files/launcher.exe" download class="nav-link" data-v-b6e8800a>Начать играть</a></li>
+            <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Форум</a></li>
+          </ul>
+        </li>
+        <li class="nav-block" data-v-b6e8800a>
+          <span class="title" data-v-b6e8800a>Важная информация</span>
+          <ul data-v-b6e8800a>
+            <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Пользовательское соглашение</a></li>
+            <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Правила оплаты</a></li>
+            <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Политика обработки персональных данных</a></li>
+          </ul>
+        </li>
+        <li class="nav-block" data-v-b6e8800a>
+          <span class="title" data-v-b6e8800a>Контакты</span>
+          <ul data-v-b6e8800a>
+            <li data-v-b6e8800a><a href="https://discord.gg/wAczxzJzvF" target="_blank" class="nav-link" data-v-b6e8800a>Канал поддержки в Discord</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="payments" data-v-b6e8800a>
+      <ul class="payment-method-list" data-v-b6e8800a>
+        <li aria-label="МИР" data-v-b6e8800a>
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="52" height="14" viewBox="0 0 52 14">
+            <defs>
+              <linearGradient id="mirGradientA" x1="25.6" y1="0" x2="25.6" y2="14" gradientUnits="userSpaceOnUse">
+                <stop stop-color="currentColor"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity=".5"></stop>
+              </linearGradient>
+              <linearGradient id="mirGradientB" x1="25.6" y1="0" x2="25.6" y2="14" gradientUnits="userSpaceOnUse">
+                <stop stop-color="currentColor"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity=".5"></stop>
+              </linearGradient>
+            </defs>
+            <g fill="none">
+              <g opacity=".5">
+                <path d="M0 0h4.8c.4 0 1.8-.1 2.3 1.9l2 6.4h.2l2-6.4c.5-2 2-1.9 2.6-1.9h4.5v14h-4.7V5.7h-.3L11 14H7.4L5 5.7h-.5V14H0M20.3 0h4.6v8.3h.5l3-6.8c.6-1.4 2-1.5 2-1.5h4.3v14H30V5.7h-.3l-3 6.8c-.6 1.4-2 1.5-2 1.5h-4.4M41 9.8V14h-4.4V6.7h14.3c-.6 1.8-2.6 3-5 3" fill="url(#mirGradientA)"></path>
+                <path d="M51.2 5.8a4.8 4.8 0 0 0-5-5.8h-9.9c.3 3 3 5.8 5.7 5.8" fill="url(#mirGradientB)"></path>
+              </g>
+            </g>
+          </svg>
+        </li>
+        <li aria-label="VISA" data-v-b6e8800a>
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="47" height="15" viewBox="0 0 47 15">
+            <defs>
+              <linearGradient id="visaGradient" x1="23.29" y1="0" x2="23.29" y2="15" gradientUnits="userSpaceOnUse">
+                <stop stop-color="currentColor"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity=".5"></stop>
+              </linearGradient>
+            </defs>
+            <g fill="none">
+              <path opacity=".5" d="m17.71.23-6.1 14.55h-4L4.6 3.18a1.7 1.7 0 0 0-.9-1.29A15 15 0 0 0 0 .69L.08.22h6.4a1.7 1.7 0 0 1 1.74 1.5l1.58 8.45L13.72.3h4zm15.6 9.8c0-3.85-5.27-4.07-5.27-5.73 0-.53.53-1.06 1.58-1.2a6.5 6.5 0 0 1 3.7.67L34 .67A11 11 0 0 0 30.45 0c-3.69 0-6.33 1.96-6.33 4.82 0 2.11 1.89 3.25 3.32 3.92 1.43.68 1.96 1.13 1.96 1.81 0 .98-1.13 1.43-2.26 1.43a8.4 8.4 0 0 1-3.85-.9l-.68 3.17q2.01.75 4.14.75c3.92 0 6.49-1.96 6.56-4.97m9.8 4.75h3.48L43.57.23h-3.24a1.7 1.7 0 0 0-1.59 1.06L33.1 14.78h3.92l.75-2.19h4.83zM38.9 9.65l1.96-5.42 1.13 5.42zM23.07.23l-3.1 14.55h-3.76L19.3.23z" fill="url(#visaGradient)"></path>
+            </g>
+          </svg>
+        </li>
+        <li aria-label="Mastercard" data-v-b6e8800a>
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="32" height="20" viewBox="0 0 32 20">
+            <defs>
+              <linearGradient id="mcGradientA" x1="10" y1="0" x2="10" y2="20" gradientUnits="userSpaceOnUse">
+                <stop stop-color="currentColor"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity=".5"></stop>
+              </linearGradient>
+              <linearGradient id="mcGradientB" x1="22" y1="0" x2="22" y2="20" gradientUnits="userSpaceOnUse">
+                <stop stop-color="currentColor"></stop>
+                <stop offset="1" stop-color="currentColor" stop-opacity=".5"></stop>
+              </linearGradient>
+            </defs>
+            <g fill="none">
+              <path opacity=".35" d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20Z" fill="url(#mcGradientA)"></path>
+              <path opacity=".25" d="M22 20C27.5228 20 32 15.5228 32 10C32 4.47715 27.5228 0 22 0C16.4772 0 12 4.47715 12 10C12 15.5228 16.4772 20 22 20Z" fill="url(#mcGradientB)"></path>
+            </g>
+          </svg>
+        </li>
+        <li aria-label="СБП" data-v-b6e8800a>
+          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="39" height="22" viewBox="0 0 39 22">
+            <defs>
+              <linearGradient id="sbpGradientA" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff"></stop>
+                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+              </linearGradient>
+              <linearGradient id="sbpGradientB" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff"></stop>
+                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+              </linearGradient>
+              <linearGradient id="sbpGradientC" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#fff"></stop>
+                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+              </linearGradient>
+            </defs>
+            <g fill="none">
+              <path d="M38.76 14.64h-1.92v-3.77H35v3.77h-1.92V9.26h5.7z" fill="url(#sbpGradientA)" fill-opacity=".5"></path>
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M29.13 14.83c1.72 0 3-1.05 3-2.65 0-1.54-.95-2.55-2.52-2.55q-1.1.02-1.78.7c.1-.91.88-1.58 1.73-1.58h1.67l.84-1.6s-1.86.04-2.72.04c-1.97.04-3.3 1.82-3.3 4 0 2.53 1.3 3.64 3.08 3.64m0-3.79c.65 0 1.09.42 1.09 1.14 0 .65-.4 1.18-1.08 1.18-.66 0-1.1-.5-1.1-1.17 0-.71.44-1.15 1.1-1.15" fill="url(#sbpGradientB)" fill-opacity=".5"></path>
+              <path d="m24.5 12.84s-.46.26-1.14.31c-.78.03-1.47-.47-1.47-1.34 0-.85.61-1.34 1.45-1.34.52 0 1.2.36 1.2.36l.76-1.38a3 3 0 0 0-1.84-.55c-1.85 0-3.29 1.2-3.29 2.9 0 1.72 1.35 2.9 3.29 2.86a4 4 0 0 0 1.74-.5z" fill="url(#sbpGradientC)" fill-opacity=".5"></path>
+              <path d="m0 4.79 2.66 4.76v2.9L0 17.22z" fill="#606060" fill-opacity=".75"></path>
+              <path d="m10.23 7.82 2.5-1.53h5.1l-7.6 4.65z" fill="#6D6D6D" fill-opacity=".75"></path>
+              <path d="M10.22 4.76v6.3L7.57 9.43V0z" fill="#C2C2C2" fill-opacity=".5"></path>
+              <path d="M17.84 6.28h-5.11l-2.51-1.52L7.56 0z" fill="#939393" fill-opacity=".75"></path>
+              <path d="M10.23 17.23v-3.05l-2.67-1.61V22z" fill="#9F9F9F" fill-opacity=".75"></path>
+              <path d="M12.72 15.72 2.66 9.55 0 4.8l17.82 10.9z" fill="gray" fill-opacity=".75"></path>
+              <path d="m7.56 22 2.67-4.77 2.49-1.51h5.1z" fill="#6E6E6E" fill-opacity=".75"></path>
+              <path d="m0 17.2 7.58-4.63L5.03 11l-2.37 1.46z" fill="#676767" fill-opacity=".75"></path>
+            </g>
+          </svg>
+        </li>
+      </ul>
+      <div class="system-status" data-v-b6e8800a>Все системы в порядке</div>
+    </div>
+  </footer>
+
+  <script src="js/index.js"></script>
+  <div class="custom-scrollbar" aria-hidden="true">
+    <div class="custom-scrollbar__thumb"></div>
+  </div>
+
+<style>
+#gm-sound-lock {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, .94);
+    font-family: Arial, sans-serif;
+}
+
+.gm-sound-box {
+    width: min(420px, calc(100% - 40px));
+    padding: 35px 25px;
+    text-align: center;
+    background: #101510;
+    border: 1px solid #a5ff00;
+    border-radius: 18px;
+    box-shadow: 0 0 35px rgba(165, 255, 0, .15);
+}
+
+.gm-sound-box h2 {
+    color: #a5ff00;
+    font-size: 26px;
+    margin: 0 0 12px;
+}
+
+.gm-sound-box p {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+#gm-sound-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: #a5ff00;
+    color: #080808;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s;
+}
+
+#gm-sound-button:hover {
+    background: #c0ff4d;
+    transform: scale(1.02);
+}
+
+#gm-sound-error {
+    color: #ff7777;
+    font-size: 12px;
+    margin-top: 15px;
+}
+</style>
+
+<div id="gm-sound-lock">
+    <div class="gm-sound-box">
+        <h2>GOLDMAZING</h2>
+        <p>Чтобы продолжить, включите звук, нажав кнопку.</p>
+        <button id="gm-sound-button">ВКЛЮЧИТЬ ЗВУК</button>
+        <div id="gm-sound-error"></div>
+    </div>
+</div>
+
+<script>
+(() => {
+    const overlay = document.getElementById('gm-sound-lock');
+    const button = document.getElementById('gm-sound-button');
+    const error = document.getElementById('gm-sound-error');
+
+    if (!overlay || !button) return;
+
+    const blocked = [...document.body.children].filter(el =>
+        el !== overlay &&
+        el.tagName !== 'SCRIPT' &&
+        el.tagName !== 'STYLE'
+    );
+
+    const previousInert = blocked.map(el => el.inert);
+    const previousOverflow = document.body.style.overflow;
+
+    blocked.forEach(el => el.inert = true);
+    document.body.style.overflow = 'hidden';
+
+    button.addEventListener('click', async () => {
+        button.disabled = true;
+        button.textContent = 'ЗАПУСК...';
+        error.textContent = '';
+
+        const mainVideo = document.getElementById('heroVideo');
+        const secondVideo = document.getElementById('loop-player');
+
+        try {
+            if (mainVideo) {
+                mainVideo.muted = false;
+                mainVideo.volume = 1;
+            }
+
+            // Запускаем главное видео непосредственно по клику.
+            const mainPlay = mainVideo ? mainVideo.play() : Promise.resolve();
+
+            // Второе видео тоже пробуем включить со звуком.
+            let secondPlay = Promise.resolve();
+
+            if (secondVideo) {
+                secondVideo.muted = false;
+                secondVideo.volume = 1;
+                secondPlay = secondVideo.play().catch(() => {});
+            }
+
+            await mainPlay;
+            await secondPlay;
+
+            blocked.forEach((el, i) => {
+                el.inert = previousInert[i];
+            });
+
+            document.body.style.overflow = previousOverflow;
+            overlay.remove();
+
+        } catch (e) {
+            button.disabled = false;
+            button.textContent = 'ПОПРОБОВАТЬ ЕЩЁ РАЗ';
+            error.textContent = 'Не удалось включить видео. Нажмите кнопку ещё раз.';
+        }
+    });
+})();
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пополнение счёта | GOLDMAZING</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+    <link rel="stylesheet" href="css/donate.css?v=20260531-1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="assets/img/logo.svg" alt="Logo">
+                <div class="logo-text">
+                    <span>GOLDMAZING</span>
+                    <span>ONLINE</span>
+                </div>
+            </div>
+
+            <div class="header__online">
+                <svg class="header__online--icon" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g opacity=".75" fill="#fff">
+                        <path d="M6.494 8a2.512 2.512 0 0 0 2.51-2.51 2.512 2.512 0 0 0-2.51-2.51 2.512 2.512 0 0 0-2.51 2.51A2.512 2.512 0 0 0 6.494 8Zm.94.627H5.553a3.769 3.769 0 0 0-3.764 3.765v.628h9.411v-.628a3.768 3.768 0 0 0-3.764-3.765Z"></path>
+                        <path d="M10.951 7.403a3.558 3.558 0 0 0 .471-2.159c-.112-1.12-.737-2.109-1.759-2.786L8.97 3.504c.702.465 1.13 1.128 1.204 1.866A2.317 2.317 0 0 1 9.5 7.243l-.748.748 1.015.298c2.656.778 2.686 3.449 2.686 3.476h1.255c0-1.123-.6-3.316-2.758-4.362Z"></path>
+                    </g>
+                </svg>
+                <p class="header__online_text">Игроков:</p>
+                <span class="header__online_count">640</span>
+            </div>
+        </div>
+
+        <button class="burger-btn" id="burgerBtn" aria-label="Меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="mainNav">
+            <a href="index.html">Главная</a>
+            <a href="#">Форум</a>
+            <a href="index.html#news">Новости</a>
+            <a href="index.html#media">О проекте</a>
+            <a href="donate.html" class="nav-donate">Пополнить счёт</a>
+        </nav>
+
+        <div class="right-panel">
+            <div class="socials">
+                <a href="https://vk.ru/club243613082" target="_blank" aria-label="VK">
+                    <i class="fa-brands fa-vk"></i>
+                </a>
+                <a href="https://t.me/GOLDMAZING" target="_blank" aria-label="Telegram">
+                    <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="https://discord.gg/wAczxzJzvF" target="_blank" aria-label="Discord">
+                    <i class="fa-brands fa-discord"></i>
+                </a>
+            </div>
+            <a href="donate.html" class="btn">Пополнить счёт</a>
+        </div>
+    </header>
+
+    <main class="donate-container">
+        <h1 class="donate-title">ПОПОЛНЕНИЕ СЧЁТА</h1>
+        <div class="donate-wrapper">
+
+            <section class="donate-card">
+                <h2 class="card-subtitle">ЗАПОЛНИТЕ ДАННЫЕ</h2>
+                <form class="donate-form">
+
+                    <div class="input-group">
+                        <i class="fa-solid fa-server input-icon green-icon"></i>
+                        <select required>
+                            <option value="" disabled selected hidden>Выберите ваш сервер</option>
+                            <option value="1">MOSCOW</option>
+                        </select>
+                        <i class="fa-solid fa-chevron-down select-arrow"></i>
+                    </div>
+
+                    <div class="input-group">
+                        <i class="fa-solid fa-user input-icon green-icon"></i>
+                        <input type="text" placeholder="Ваш никнейм" required>
+                    </div>
+
+                    <div class="input-group">
+                        <i class="fa-solid fa-envelope input-icon green-icon"></i>
+                        <input type="email" placeholder="Дискорд юзернейм" required>
+                    </div>
+
+                    <div class="input-group">
+                        <i class="fa-solid fa-ruble-sign input-icon green-icon"></i>
+                        <input type="number" placeholder="Сумма" min="1" required id="amount-input">
+                    </div>
+
+                </form>
+            </section>
+
+            <section class="donate-card">
+                <h2 class="card-subtitle">СПОСОБЫ ПОПОЛНЕНИЯ</h2>
+
+                    <label class="method-item">
+                        <input type="radio" name="payment_method" value="sbp">
+                        <span class="method-box"><img src="assets/img/partners/sbp.png" alt="СБП" class="method-img sbp-img"></span>
+                    </label>
+
+                <div class="checkout-summary">
+                    <span>К ОПЛАТЕ:</span>
+                    <span class="total-price"><span id="summary-price">0</span> ₽</span>
+                </div>
+
+                <button type="submit" class="btn-submit">ПЕРЕЙТИ К ОПЛАТЕ</button>
+
+                <p class="terms-text">
+                    Продолжая, я соглашаюсь <br> с <a href="#">условиями оферты</a>.
+                </p>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="majestic-footer" data-v-b6e8800a>
+        <div class="company" data-v-b6e8800a>
+            <div class="footer-logo">
+                <img src="assets/img/logo.svg" alt="GOLDMAZING">
+                <div class="logo-text">
+                    <span>GOLDMAZING</span>
+                    <span>ONLINE</span>
+                </div>
+            </div>
+        </div>
+
+        <nav data-v-b6e8800a>
+            <ul data-v-b6e8800a>
+                <li class="nav-block" data-v-b6e8800a>
+                    <span class="title" data-v-b6e8800a>Игрокам</span>
+                    <ul data-v-b6e8800a>
+                        <li data-v-b6e8800a><a href="assets/files/launcher.exe" download class="nav-link" data-v-b6e8800a>Начать играть</a></li>
+                        <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Форум</a></li>
+                    </ul>
+                </li>
+                <li class="nav-block" data-v-b6e8800a>
+                    <span class="title" data-v-b6e8800a>Важная информация</span>
+                    <ul data-v-b6e8800a>
+                        <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Пользовательское соглашение</a></li>
+                        <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Правила оплаты</a></li>
+                        <li data-v-b6e8800a><a href="#" class="nav-link" data-v-b6e8800a>Политика обработки персональных данных</a></li>
+                    </ul>
+                </li>
+                <li class="nav-block" data-v-b6e8800a>
+                    <span class="title" data-v-b6e8800a>Контакты</span>
+                    <ul data-v-b6e8800a>
+            <li data-v-b6e8800a><a href="https://discord.gg/wAczxzJzvF" target="_blank" class="nav-link" data-v-b6e8800a>Канал поддержки в Discord</a></li>
+                       </li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+               <li aria-label="СБП" data-v-b6e8800a>
+                    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="39" height="22" viewBox="0 0 39 22">
+                        <defs>
+                            <linearGradient id="donateSbpGradientA" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#fff"></stop>
+                                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+                            </linearGradient>
+                            <linearGradient id="donateSbpGradientB" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#fff"></stop>
+                                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+                            </linearGradient>
+                            <linearGradient id="donateSbpGradientC" x1="19.38" y1="0" x2="19.38" y2="22" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#fff"></stop>
+                                <stop offset="1" stop-color="#fff" stop-opacity=".5"></stop>
+                            </linearGradient>
+                        </defs>
+                        <g fill="none">
+                            <path d="M38.76 14.64h-1.92v-3.77H35v3.77h-1.92V9.26h5.7z" fill="url(#donateSbpGradientA)" fill-opacity=".5"></path>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M29.13 14.83c1.72 0 3-1.05 3-2.65 0-1.54-.95-2.55-2.52-2.55q-1.1.02-1.78.7c.1-.91.88-1.58 1.73-1.58h1.67l.84-1.6s-1.86.04-2.72.04c-1.97.04-3.3 1.82-3.3 4 0 2.53 1.3 3.64 3.08 3.64m0-3.79c.65 0 1.09.42 1.09 1.14 0 .65-.4 1.18-1.08 1.18-.66 0-1.1-.5-1.1-1.17 0-.71.44-1.15 1.1-1.15" fill="url(#donateSbpGradientB)" fill-opacity=".5"></path>
+                            <path d="m24.5 12.84s-.46.26-1.14.31c-.78.03-1.47-.47-1.47-1.34 0-.85.61-1.34 1.45-1.34.52 0 1.2.36 1.2.36l.76-1.38a3 3 0 0 0-1.84-.55c-1.85 0-3.29 1.2-3.29 2.9 0 1.72 1.35 2.9 3.29 2.86a4 4 0 0 0 1.74-.5z" fill="url(#donateSbpGradientC)" fill-opacity=".5"></path>
+                            <path d="m0 4.79 2.66 4.76v2.9L0 17.22z" fill="#606060" fill-opacity=".75"></path>
+                            <path d="m10.23 7.82 2.5-1.53h5.1l-7.6 4.65z" fill="#6D6D6D" fill-opacity=".75"></path>
+                            <path d="M10.22 4.76v6.3L7.57 9.43V0z" fill="#C2C2C2" fill-opacity=".5"></path>
+                            <path d="M17.84 6.28h-5.11l-2.51-1.52L7.56 0z" fill="#939393" fill-opacity=".75"></path>
+                            <path d="M10.23 17.23v-3.05l-2.67-1.61V22z" fill="#9F9F9F" fill-opacity=".75"></path>
+                            <path d="M12.72 15.72 2.66 9.55 0 4.8l17.82 10.9z" fill="gray" fill-opacity=".75"></path>
+                            <path d="m7.56 22 2.67-4.77 2.49-1.51h5.1z" fill="#6E6E6E" fill-opacity=".75"></path>
+                            <path d="m0 17.2 7.58-4.63L5.03 11l-2.37 1.46z" fill="#676767" fill-opacity=".75"></path>
+                        </g>
+                    </svg>
+                </li>
+            </ul>
+            <div class="system-status" data-v-b6e8800a>Все системы в порядке</div>
+        </div>
+    </footer>
+
+    <script src="js/donate.js?v=20260531-1"></script>
+    <div class="custom-scrollbar" aria-hidden="true">
+        <div class="custom-scrollbar__thumb"></div>
+    </div>
+
+</body>
+
+</html>
