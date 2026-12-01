@@ -1,0 +1,32 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="30%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#baff00"/>
+      <stop offset="75%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#d4ff00"/>
+      <animate attributeName="x1" values="-100%;100%;-100%" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;200%;0%" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feFlood flood-color="#baff00" flood-opacity="0.65"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <text x="270" y="256"
+        text-anchor="middle"
+        dominant-baseline="central"
+        font-family="Arial, sans-serif"
+        font-size="440"
+        font-weight="bold"
+        fill="url(#shine)"
+        filter="url(#glow)">G</text>
+</svg>
